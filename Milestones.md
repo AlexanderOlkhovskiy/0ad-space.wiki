@@ -1,6 +1,6 @@
 # First public release
-* main menu logo
-* main menu background
-* hide non-relevant menu items (Structure Tree, History, Single Player Matches, Multiplayer)
-* tutorial scenario + sandbox map directly accessible from menu (like the standard 0ad tutorial)
+- [x] main menu logo: ['Vandalized' logo version](https://github.com/AlexanderOlkhovskiy/0ad-space/pull/3)
+- [x] main menu background: [Proof of concept Mount Sharp + Curiosity background](https://github.com/AlexanderOlkhovskiy/0ad-space/pull/4)
+- [ ] hide non-relevant menu items (Structure Tree, History, Single Player Matches, Multiplayer)
+- [ ] tutorial scenario + sandbox map directly accessible from menu (like the standard 0ad tutorial)
  
